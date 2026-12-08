@@ -5,18 +5,18 @@
 - **Link:** https://leetcode.com/problems/minimum-average-difference/
 - **Solved:** 2026-12-08
 
-## LeetCode #2256 — Minimum Average Difference (Medium)
+## LeetCode #2256: Minimum Average Difference (Medium)
 
 ### Approach
-Precompute `total_sum` so that at each index `i`, the left subarray sum (`prefix_sum`) and right subarray sum (`total_sum - prefix_sum`) are both known in $O(1)$ time without building a prefix-sum array. Integer floor division (`//`) gives both partition averages, with `right_avg` defaulting to `0` when the right partition is empty (`i == n - 1`). Tracking `min_diff` with a strict `<` check guarantees the smallest index is kept when multiple indices yield the same minimum difference.
+Precompute `total_sum` once, then scan `nums` left-to-right while maintaining a running `prefix_sum` for `nums[0..i]`. At each index `i`, the left sum is `prefix_sum` (over `i + 1` elements) and the right sum is `total_sum - prefix_sum` (over `n - i - 1` elements), allowing both integer-floored averages and their absolute difference to be computed in $O(1)$ time without building a prefix-sum array. Using a strict `<` check (`diff < min_diff`) ensures that ties automatically preserve the smallest index.
 
 ### Time Complexity
-$O(n)$, where $n = \text{len}(\text{nums})$ — `sum(nums)` and the single `for` loop each make one linear pass with $O(1)$ work per element.
+- **$O(n)$**: Computing `sum(nums)` takes $O(n)$, followed by a single $O(n)$ pass doing $O(1)$ arithmetic per element.
 
 ### Space Complexity
-$O(1)$ auxiliary space — only scalar variables (`total_sum`, `prefix_sum`, `min_diff`, `best_index`, and loop counters) are stored.
+- **$O(1)$**: Only scalar accumulators and tracking variables (`n`, `total_sum`, `prefix_sum`, `min_diff`, `best_index`, etc.) are stored.
 
 ### Edge Cases
-- **Empty right partition (`i == n - 1`, including `n == 1`)**: `right_count` is `0`, so the `if right_count > 0 else 0` guard prevents `ZeroDivisionError` and treats the right average as `0`.
-- **Tied minimum differences**: Using strict `diff < min_diff` preserves the earliest index (`best_index`) rather than overwriting on equality.
-- **All-zero or uniform arrays**: `diff` is `0` at `i = 0`, and strict `<` immediately locks in `best_index = 0` without unnecessary updates.
+- **Last index (`i = n - 1`)**: The right subarray is empty (`right_count == 0`), so `right_avg` must default to `0` to avoid division by zero.
+- **Single-element array (`n = 1`)**: Only `i = 0` is evaluated with `right_count = 0`, returning `0` cleanly.
+- **Tie-breaking**: Multiple indices can yield the same minimum average difference; updating `best_index` only when `diff < min_diff` guarantees the smallest index is returned.
