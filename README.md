@@ -1,1 +1,16 @@
-# leetcode-solutions
+# Coding Solutions
+
+Daily Python 3 solutions across LeetCode and HackerRank.
+
+| Date | Platform | Problem | Difficulty | Files |
+| --- | --- | --- | --- | --- |
+| 2026-12-12 | HackerRank | Capitalize! | Easy | [code](solutions/hackerrank/2026/2026-12-12-capitalize/solution.py) · [notes](solutions/hackerrank/2026/2026-12-12-capitalize/notes.md) |
+| 2026-12-12 | LeetCode | Maximum Product of Three Elements After One Replacement | Medium | [code](solutions/2026/2026-12-12-maximum-product-of-three-elements-after-one-replacement/solution.py) · [notes](solutions/2026/2026-12-12-maximum-product-of-three-elements-after-one-replacement/notes.md) |
+| 2026-12-11 | HackerRank | Left Rotation | Easy | [code](solutions/hackerrank/2026/2026-12-11-array-left-rotation/solution.py) · [notes](solutions/hackerrank/2026/2026-12-11-array-left-rotation/notes.md) |
+| 2026-12-11 | LeetCode | Subsequence After One Replacement | Medium | [code](solutions/2026/2026-12-11-subsequence-after-one-replacement/solution.py) · [notes](solutions/2026/2026-12-11-subsequence-after-one-replacement/notes.md) |
+| 2026-12-10 | HackerRank | Tuples  | Easy | [code](solutions/hackerrank/2026/2026-12-10-python-tuples/solution.py) · [notes](solutions/hackerrank/2026/2026-12-10-python-tuples/notes.md) |
+| 2026-12-10 | LeetCode | Replace Elements in an Array | Medium | [code](solutions/2026/2026-12-10-replace-elements-in-an-array/solution.py) · [notes](solutions/2026/2026-12-10-replace-elements-in-an-array/notes.md) |
+| 2026-12-09 | HackerRank | Sparse Arrays | Medium | [code](solutions/hackerrank/2026/2026-12-09-sparse-arrays/solution.py) · [notes](solutions/hackerrank/2026/2026-12-09-sparse-arrays/notes.md) |
+| 2026-12-09 | HackerRank | Array Manipulation | Hard | [code](solutions/hackerrank/2026/2026-12-09-crush/solution.py) · [notes](solutions/hackerrank/2026/2026-12-09-crush/notes.md) |
+| 2026-12-09 | LeetCode | Match Substring After Replacement | Hard | [code](solutions/2026/2026-12-09-match-substring-after-replacement/solution.py) · [notes](solutions/2026/2026-12-09-match-substring-after-replacement/notes.md) |
+| 2026-12-09 | LeetCode | Minimum Average Difference | Medium | [code](solutions/2026/2026-12-09-minimum-average-difference/solution.py) · [notes](solutions/2026/2026-12-09-minimum-average-difference/notes.md) |
