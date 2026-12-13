@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-13 | HackerRank | String Split and Join | Easy | [code](solutions/hackerrank/2026/2026-12-13-python-string-split-and-join/solution.py) · [notes](solutions/hackerrank/2026/2026-12-13-python-string-split-and-join/notes.md) |
 | 2026-12-13 | LeetCode | Replace All Digits with Characters | Easy | [code](solutions/2026/2026-12-13-replace-all-digits-with-characters/solution.py) · [notes](solutions/2026/2026-12-13-replace-all-digits-with-characters/notes.md) |
 | 2026-12-12 | HackerRank | Capitalize! | Easy | [code](solutions/hackerrank/2026/2026-12-12-capitalize/solution.py) · [notes](solutions/hackerrank/2026/2026-12-12-capitalize/notes.md) |
 | 2026-12-12 | LeetCode | Maximum Product of Three Elements After One Replacement | Medium | [code](solutions/2026/2026-12-12-maximum-product-of-three-elements-after-one-replacement/solution.py) · [notes](solutions/2026/2026-12-12-maximum-product-of-three-elements-after-one-replacement/notes.md) |
