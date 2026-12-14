@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 | HackerRank | Find the Runner-Up Score!   | Easy | [code](solutions/hackerrank/2026/2026-12-14-find-second-maximum-number-in-a-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-14-find-second-maximum-number-in-a-list/notes.md) |
 | 2026-12-14 | LeetCode | Count Fertile Pyramids in a Land | Hard | [code](solutions/2026/2026-12-14-count-fertile-pyramids-in-a-land/solution.py) · [notes](solutions/2026/2026-12-14-count-fertile-pyramids-in-a-land/notes.md) |
 | 2026-12-13 | HackerRank | String Split and Join | Easy | [code](solutions/hackerrank/2026/2026-12-13-python-string-split-and-join/solution.py) · [notes](solutions/hackerrank/2026/2026-12-13-python-string-split-and-join/notes.md) |
 | 2026-12-13 | LeetCode | Replace All Digits with Characters | Easy | [code](solutions/2026/2026-12-13-replace-all-digits-with-characters/solution.py) · [notes](solutions/2026/2026-12-13-replace-all-digits-with-characters/notes.md) |
