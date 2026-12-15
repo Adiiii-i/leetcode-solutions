@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | HackerRank | Write a function | Medium | [code](solutions/hackerrank/2026/2026-12-16-write-a-function/solution.py) · [notes](solutions/hackerrank/2026/2026-12-16-write-a-function/notes.md) |
 | 2026-12-16 | LeetCode | Find All Groups of Farmland | Medium | [code](solutions/2026/2026-12-16-find-all-groups-of-farmland/solution.py) · [notes](solutions/2026/2026-12-16-find-all-groups-of-farmland/notes.md) |
 | 2026-12-15 | HackerRank | Nested Lists | Easy | [code](solutions/hackerrank/2026/2026-12-15-nested-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-15-nested-list/notes.md) |
 | 2026-12-14 | HackerRank | Find the Runner-Up Score!   | Easy | [code](solutions/hackerrank/2026/2026-12-14-find-second-maximum-number-in-a-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-14-find-second-maximum-number-in-a-list/notes.md) |
