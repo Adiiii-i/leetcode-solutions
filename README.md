@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | LeetCode | Check If String Is a Prefix of Array | Easy | [code](solutions/2026/2026-12-19-check-if-string-is-a-prefix-of-array/solution.py) · [notes](solutions/2026/2026-12-19-check-if-string-is-a-prefix-of-array/notes.md) |
 | 2026-12-18 | HackerRank | Print Function | Easy | [code](solutions/hackerrank/2026/2026-12-18-python-print/solution.py) · [notes](solutions/hackerrank/2026/2026-12-18-python-print/notes.md) |
 | 2026-12-18 | LeetCode | Minimum Cost to Divide Array Into Subarrays | Hard | [code](solutions/2026/2026-12-18-minimum-cost-to-divide-array-into-subarrays/solution.py) · [notes](solutions/2026/2026-12-18-minimum-cost-to-divide-array-into-subarrays/notes.md) |
 | 2026-12-17 | HackerRank | Delete a Node | Easy | [code](solutions/hackerrank/2026/2026-12-17-delete-a-node-from-a-linked-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-17-delete-a-node-from-a-linked-list/notes.md) |
