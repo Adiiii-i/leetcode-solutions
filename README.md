@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-21 | LeetCode | Check if an Original String Exists Given Two Encoded Strings | Hard | [code](solutions/2026/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings/solution.py) · [notes](solutions/2026/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings/notes.md) |
 | 2026-12-19 | HackerRank | Merge two sorted linked lists | Easy | [code](solutions/hackerrank/2026/2026-12-19-merge-two-sorted-linked-lists/solution.py) · [notes](solutions/hackerrank/2026/2026-12-19-merge-two-sorted-linked-lists/notes.md) |
 | 2026-12-19 | LeetCode | Check If String Is a Prefix of Array | Easy | [code](solutions/2026/2026-12-19-check-if-string-is-a-prefix-of-array/solution.py) · [notes](solutions/2026/2026-12-19-check-if-string-is-a-prefix-of-array/notes.md) |
 | 2026-12-18 | HackerRank | Print Function | Easy | [code](solutions/hackerrank/2026/2026-12-18-python-print/solution.py) · [notes](solutions/hackerrank/2026/2026-12-18-python-print/notes.md) |
