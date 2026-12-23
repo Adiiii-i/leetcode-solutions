@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | HackerRank | collections.Counter() | Easy | [code](solutions/hackerrank/2026/2026-12-23-collections-counter/solution.py) · [notes](solutions/hackerrank/2026/2026-12-23-collections-counter/notes.md) |
 | 2026-12-22 | HackerRank | Reverse a doubly linked list | Easy | [code](solutions/hackerrank/2026/2026-12-22-reverse-a-doubly-linked-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-22-reverse-a-doubly-linked-list/notes.md) |
 | 2026-12-21 | HackerRank | Polar Coordinates | Easy | [code](solutions/hackerrank/2026/2026-12-21-polar-coordinates/solution.py) · [notes](solutions/hackerrank/2026/2026-12-21-polar-coordinates/notes.md) |
 | 2026-12-21 | LeetCode | Check if an Original String Exists Given Two Encoded Strings | Hard | [code](solutions/2026/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings/solution.py) · [notes](solutions/2026/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings/notes.md) |
