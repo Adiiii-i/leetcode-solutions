@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | HackerRank | Cycle Detection | Medium | [code](solutions/hackerrank/2026/2026-12-24-detect-whether-a-linked-list-contains-a-cycle/solution.py) · [notes](solutions/hackerrank/2026/2026-12-24-detect-whether-a-linked-list-contains-a-cycle/notes.md) |
 | 2026-12-24 | LeetCode | Bulb Switcher | Medium | [code](solutions/2026/2026-12-24-bulb-switcher/solution.py) · [notes](solutions/2026/2026-12-24-bulb-switcher/notes.md) |
 | 2026-12-23 | HackerRank | collections.Counter() | Easy | [code](solutions/hackerrank/2026/2026-12-23-collections-counter/solution.py) · [notes](solutions/hackerrank/2026/2026-12-23-collections-counter/notes.md) |
 | 2026-12-22 | HackerRank | Reverse a doubly linked list | Easy | [code](solutions/hackerrank/2026/2026-12-22-reverse-a-doubly-linked-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-22-reverse-a-doubly-linked-list/notes.md) |
