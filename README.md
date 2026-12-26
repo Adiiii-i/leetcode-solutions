@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | LeetCode | Toggle Light Bulbs | Easy | [code](solutions/2026/2026-12-26-toggle-light-bulbs/solution.py) · [notes](solutions/2026/2026-12-26-toggle-light-bulbs/notes.md) |
 | 2026-12-25 | HackerRank | Find a string | Easy | [code](solutions/hackerrank/2026/2026-12-25-find-a-string/solution.py) · [notes](solutions/hackerrank/2026/2026-12-25-find-a-string/notes.md) |
 | 2026-12-25 | LeetCode | Binary Tree Inorder Traversal | Easy | [code](solutions/2026/2026-12-25-binary-tree-inorder-traversal/solution.py) · [notes](solutions/2026/2026-12-25-binary-tree-inorder-traversal/notes.md) |
 | 2026-12-24 | HackerRank | Cycle Detection | Medium | [code](solutions/hackerrank/2026/2026-12-24-detect-whether-a-linked-list-contains-a-cycle/solution.py) · [notes](solutions/hackerrank/2026/2026-12-24-detect-whether-a-linked-list-contains-a-cycle/notes.md) |
