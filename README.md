@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | HackerRank | Finding the percentage | Easy | [code](solutions/hackerrank/2026/2026-12-27-finding-the-percentage/solution.py) · [notes](solutions/hackerrank/2026/2026-12-27-finding-the-percentage/notes.md) |
 | 2026-12-27 | LeetCode | Traffic Signal Color | Easy | [code](solutions/2026/2026-12-27-traffic-signal-color/solution.py) · [notes](solutions/2026/2026-12-27-traffic-signal-color/notes.md) |
 | 2026-12-26 | LeetCode | Toggle Light Bulbs | Easy | [code](solutions/2026/2026-12-26-toggle-light-bulbs/solution.py) · [notes](solutions/2026/2026-12-26-toggle-light-bulbs/notes.md) |
 | 2026-12-25 | HackerRank | Find a string | Easy | [code](solutions/hackerrank/2026/2026-12-25-find-a-string/solution.py) · [notes](solutions/hackerrank/2026/2026-12-25-find-a-string/notes.md) |
