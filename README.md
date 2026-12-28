@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | HackerRank | Collections.namedtuple() | Easy | [code](solutions/hackerrank/2026/2026-12-28-py-collections-namedtuple/solution.py) · [notes](solutions/hackerrank/2026/2026-12-28-py-collections-namedtuple/notes.md) |
 | 2026-12-28 | HackerRank | What's Your Name? | Easy | [code](solutions/hackerrank/2026/2026-12-28-whats-your-name/solution.py) · [notes](solutions/hackerrank/2026/2026-12-28-whats-your-name/notes.md) |
 | 2026-12-28 | LeetCode | Two Sum | Easy | [code](solutions/2026/2026-12-28-two-sum/solution.py) · [notes](solutions/2026/2026-12-28-two-sum/notes.md) |
 | 2026-12-27 | HackerRank | Finding the percentage | Easy | [code](solutions/hackerrank/2026/2026-12-27-finding-the-percentage/solution.py) · [notes](solutions/hackerrank/2026/2026-12-27-finding-the-percentage/notes.md) |
