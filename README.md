@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | HackerRank | Designer Door Mat | Easy | [code](solutions/hackerrank/2026/2026-12-30-designer-door-mat/solution.py) · [notes](solutions/hackerrank/2026/2026-12-30-designer-door-mat/notes.md) |
 | 2026-12-30 | LeetCode | Kth Distinct String in an Array | Easy | [code](solutions/2026/2026-12-30-kth-distinct-string-in-an-array/solution.py) · [notes](solutions/2026/2026-12-30-kth-distinct-string-in-an-array/notes.md) |
 | 2026-12-29 | HackerRank | Calendar Module | Easy | [code](solutions/hackerrank/2026/2026-12-29-calendar-module/solution.py) · [notes](solutions/hackerrank/2026/2026-12-29-calendar-module/notes.md) |
 | 2026-12-29 | HackerRank | String Formatting | Easy | [code](solutions/hackerrank/2026/2026-12-29-python-string-formatting/solution.py) · [notes](solutions/hackerrank/2026/2026-12-29-python-string-formatting/notes.md) |
