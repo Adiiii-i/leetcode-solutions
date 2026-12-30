@@ -2,7 +2,7 @@
 
 [https://leetcode.com/problems/kth-distinct-string-in-an-array/](https://leetcode.com/problems/kth-distinct-string-in-an-array/) · Easy
 
-Count frequencies with `Counter`, then do a second pass over `arr` and decrement `k` each time we hit a string with count `1`.
-Doing the second pass over `arr` keeps the original order explicit instead of relying on dict insertion order, and falling through to `""` handles fewer than `k` distinct strings.
-Gotcha: don't try to track distincts in a single pass with a `set`—a string that looks distinct early on can appear again later.
-Time: O(n), Space: O(n) for the frequency map.
+Two-pass frequency count with `Counter(arr)`, then walk `arr` in order and decrement `k` whenever `counts[s] == 1` until `k == 0` (returning `""` if we run out).
+You could iterate `counts` directly in Python 3.7+ since `Counter` preserves insertion order, though walking `arr` is just as simple and doesn't rely on dict ordering.
+Gotcha: don't try to track distinct strings with a single `set` by toggling membership—a string appearing 3 times would get added back on the third hit.
+`Time: O(n), Space: O(n)` (treating string hashing/comparison as `O(1)`, otherwise scaled by string length).
