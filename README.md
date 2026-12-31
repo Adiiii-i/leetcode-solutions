@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | HackerRank | Lists | Easy | [code](solutions/hackerrank/2026/2026-12-31-python-lists/solution.py) · [notes](solutions/hackerrank/2026/2026-12-31-python-lists/notes.md) |
 | 2026-12-31 | HackerRank | Insert a Node at the Tail of a Linked List | Easy | [code](solutions/hackerrank/2026/2026-12-31-insert-a-node-at-the-tail-of-a-linked-list/solution.py) · [notes](solutions/hackerrank/2026/2026-12-31-insert-a-node-at-the-tail-of-a-linked-list/notes.md) |
 | 2026-12-31 | LeetCode | Find Center of Star Graph | Easy | [code](solutions/2026/2026-12-31-find-center-of-star-graph/solution.py) · [notes](solutions/2026/2026-12-31-find-center-of-star-graph/notes.md) |
 | 2026-12-30 | HackerRank | Designer Door Mat | Easy | [code](solutions/hackerrank/2026/2026-12-30-designer-door-mat/solution.py) · [notes](solutions/hackerrank/2026/2026-12-30-designer-door-mat/notes.md) |
