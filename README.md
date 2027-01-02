@@ -4,6 +4,7 @@ Daily Python 3 solutions across LeetCode and HackerRank.
 
 | Date | Platform | Problem | Difficulty | Files |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | HackerRank | The Minion Game | Medium | [code](solutions/hackerrank/2027/2027-01-02-the-minion-game/solution.py) · [notes](solutions/hackerrank/2027/2027-01-02-the-minion-game/notes.md) |
 | 2027-01-01 | HackerRank | Exceptions | Easy | [code](solutions/hackerrank/2027/2027-01-01-exceptions/solution.py) · [notes](solutions/hackerrank/2027/2027-01-01-exceptions/notes.md) |
 | 2027-01-01 | HackerRank | DefaultDict Tutorial | Easy | [code](solutions/hackerrank/2027/2027-01-01-defaultdict-tutorial/solution.py) · [notes](solutions/hackerrank/2027/2027-01-01-defaultdict-tutorial/notes.md) |
 | 2027-01-01 | LeetCode | First Bad Version | Easy | [code](solutions/2027/2027-01-01-first-bad-version/solution.py) · [notes](solutions/2027/2027-01-01-first-bad-version/notes.md) |
